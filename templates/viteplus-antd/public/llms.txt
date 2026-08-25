@@ -1,0 +1,8 @@
+# VitePlus Antd
+
+VitePlus Antd is a React, Vite+, and Ant Design admin dashboard template with routing, charts, and table examples.
+
+## Links
+
+- [Application home](/)
+- [Project README](https://github.com/brandonxiang/viteplus-antd#readme)

@@ -1,0 +1,65 @@
+{
+  "name": "@brandonxiang/create",
+  "version": "1.0.0",
+  "description": "Vite+ template catalog for Brandon Xiang projects.",
+  "keywords": [
+    "antd",
+    "create",
+    "fastify",
+    "react",
+    "template",
+    "typescript",
+    "vite",
+    "vite-plus"
+  ],
+  "homepage": "https://github.com/brandonxiang/viteplus-collections#readme",
+  "bugs": {
+    "url": "https://github.com/brandonxiang/viteplus-collections/issues"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brandonxiang/viteplus-collections.git"
+  },
+  "workspaces": [
+    "templates/*"
+  ],
+  "files": [
+    "assets",
+    "docs",
+    "README.md",
+    "templates"
+  ],
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "vite-plus": "^0.2.4"
+  },
+  "packageManager": "pnpm@10.17.1",
+  "createConfig": {
+    "templates": [
+      {
+        "name": "viteplus-antd",
+        "description": "React SPA admin template with Ant Design and Vite+.",
+        "template": "./templates/viteplus-antd"
+      },
+      {
+        "name": "viteplus-antd-ssr",
+        "description": "SSR Ant Design template powered by Vite+.",
+        "template": "./templates/viteplus-antd-ssr"
+      },
+      {
+        "name": "viteplus-antd-mobile",
+        "description": "Mobile Ant Design template powered by Vite+.",
+        "template": "./templates/viteplus-antd-mobile"
+      },
+      {
+        "name": "viteplus-fastify",
+        "description": "Fastify starter template powered by Vite+.",
+        "template": "./templates/viteplus-fastify"
+      }
+    ]
+  }
+}
